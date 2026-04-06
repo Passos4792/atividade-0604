@@ -1,0 +1,1 @@
+mudei o código que antes usava horas de estudo e nota, para usar quantidade de produtos e preço. Também troquei os textos da tela e os números que a IA usa para aprender, para fazer sentido com preço em vez de nota.
